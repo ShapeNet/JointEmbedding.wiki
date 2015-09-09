@@ -1,0 +1,3 @@
+## How do I ask a question? How do I report a problem?
+
+Open an issue! Go to the main repository page, then click on the tab on the right-hand side that says "issues", then click the button that says "new issue". Or, alternately, just click [here for the issues page](https://github.com/ShapeNet/JointEmbedding/issues) or [here to open a new issue](https://github.com/ShapeNet/JointEmbedding/issues/new).
